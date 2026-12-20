@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lalit Mohan Singh Shakya</title>
+<meta name="claude:search" content="Personal website of Lalit Mohan Singh Shakya, an IT professional from Ambala Cantt, Haryana. Interactive CV site with an animated network hero, expandable career timeline since 2001, filterable skills, education and a contact form. Covers networking, servers, technical support, tenders and digital forensics.">
+<meta name="description" content="Lalit Mohan Singh Shakya: IT professional in Ambala Cantt, Haryana. Networking, servers, technical support, tenders and digital forensics since 2001.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--surf:#fff;--ink:#0f1b33;--muted:#52617a;--line:#d3dbe8;--accent:#1d5bd6;--accent2:#c2610a;--on:#fff;
+--display:"Sora","Segoe UI",Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1428;--surf:#101d38;--ink:#e8eefb;--muted:#9aabc7;--line:#22345a;--accent:#5b9bff;--accent2:#ffb454;--on:#0a1428;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1428;--surf:#101d38;--ink:#e8eefb;--muted:#9aabc7;--line:#22345a;--accent:#5b9bff;--accent2:#ffb454;--on:#0a1428;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(4.5rem + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0}
+.w{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:1rem;height:4rem}
+.logo{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.6rem;margin-right:auto}
+.logo::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 25%,transparent)}
+nav{display:flex;gap:1.4rem}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.97rem}
+nav a:hover{color:var(--accent)}
+.ib{background:none;border:1px solid var(--line);color:var(--ink);width:2.4rem;height:2.4rem;border-radius:8px;cursor:pointer;font-size:1.05rem}
+.ib:hover{border-color:var(--accent)}
+#burger{display:none}
+#bar{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%;transform:scaleX(0)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .w{position:relative;padding-top:5rem;padding-bottom:3.5rem;pointer-events:none}
+.hero a,.hero button{pointer-events:auto}
+.hi{color:var(--muted);font-weight:500;margin:0 0 .75rem}
+h1{font-size:clamp(2.3rem,8vw,4.4rem);font-weight:500;letter-spacing:-.025em}
+.typed-line{font-family:var(--display);font-weight:500;font-size:clamp(1.1rem,3.4vw,1.55rem);margin:1.1rem 0 0;min-height:2em}
+.typed{color:var(--accent)}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--accent2);vertical-align:-.15em;margin-left:2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.intro{color:var(--muted);max-width:34rem;margin:1rem 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.75rem 0 0}
+.btn{display:inline-block;font:500 1rem var(--body);padding:.7rem 1.2rem;border-radius:8px;text-decoration:none;border:1px solid var(--accent);cursor:pointer}
+.btn.p{background:var(--accent);color:var(--on)}
+.btn.s{background:transparent;color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem 2rem;margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:var(--display);font-size:2rem;line-height:1.1}
+.stats span{color:var(--muted);font-size:.93rem}
+/* sections */
+section{padding:4rem 0}
+h2{font-size:1.7rem;display:flex;align-items:center;gap:1rem;margin-bottom:2rem}
+h2::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+p{margin:0 0 1rem;max-width:40rem}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:1.4rem}
+.panel h3{font-size:1.05rem;margin-bottom:.8rem}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--muted)}
+.panel li{margin:.35rem 0}
+/* timeline */
+.tl{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+details{position:relative;background:var(--surf);border:1px solid var(--line);border-radius:12px;margin:0 0 .9rem}
+details::before{content:"";position:absolute;left:-2.15rem;top:1.35rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
+details[open]{border-color:var(--accent)}
+details[open]::before{border-color:var(--accent);background:var(--accent)}
+summary{list-style:none;cursor:pointer;padding:1rem 3rem 1rem 1.2rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--accent)}
+details[open] summary::after{content:"\2212"}
+.when{display:block;color:var(--accent2);font-weight:500;font-size:.9rem}
+summary b{font-family:var(--display);font-size:1.08rem;display:block}
+summary i{font-style:normal;color:var(--muted);font-size:.95rem}
+details p{padding:0 1.2rem;margin:0 0 1.1rem;color:var(--muted)}
+/* skills */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tab{background:var(--surf);border:1px solid var(--line);color:var(--ink);padding:.45rem .95rem;border-radius:999px;font:500 .93rem var(--body);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0;padding:0;list-style:none}
+.chips li{background:var(--surf);border:1px solid var(--line);padding:.4rem .9rem;border-radius:8px;font-size:.95rem}
+.chips li:hover{border-color:var(--accent2)}
+.chips li[hidden]{display:none}
+.clients{margin-top:2.5rem}
+.clients h3{font-size:1.05rem;margin-bottom:.9rem}
+.clients .chips li{border-style:dashed}
+/* education */
+.ed{display:grid;gap:.9rem}
+.ed div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:1rem 1.2rem;background:var(--surf);border:1px solid var(--line);border-radius:12px}
+.ed b{font-family:var(--display);color:var(--accent)}
+.ed span{color:var(--muted)}
+/* contact */
+form{display:grid;gap:.9rem;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:1.4rem}
+label{font-weight:500;font-size:.95rem;display:grid;gap:.3rem}
+input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.65rem .8rem;width:100%}
+textarea{min-height:7rem;resize:vertical}
+.links{display:flex;flex-direction:column;gap:.75rem;align-items:flex-start}
+footer{border-top:1px solid var(--line);padding:1.75rem 0 2.5rem;color:var(--muted);font-size:.9rem}
+#top-btn{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:15;opacity:0;pointer-events:none;background:var(--accent);color:var(--on);border-color:var(--accent)}
+#top-btn.on{opacity:1;pointer-events:auto}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:48rem){
+  #burger{display:block}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.25rem 1rem}
+  nav.open{display:flex}
+  nav a{padding:.7rem 0}
+  .two{grid-template-columns:1fr}
+  .ed div{grid-template-columns:1fr;gap:.2rem}
+  .hero .w{padding-top:3.5rem}
+  section{padding:3rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}.caret{animation:none}.js .rv{opacity:1;transform:none;transition:none}.btn:hover{transform:none}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="w">
+    <a class="logo" href="#top">Lalit Mohan Singh Shakya</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="ib" id="theme" aria-label="Switch light or dark mode">◐</button>
+    <button class="ib" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <div id="bar"></div>
+</header>
+
+<main>
+<div class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="w">
+    <p class="hi">Hello, I’m</p>
+    <h1>Lalit Mohan</h1>
+    <p class="typed-line">I’m a <span class="typed" id="typed">Networking Expert</span><span class="caret"></span></p>
+    <p class="intro">Working in IT since 2001, from hardware and networks to servers, government tenders and overseas software support. Today I help forensic experts handle digital evidence at Geeks Microsystems, Gurugram.</p>
+    <div class="cta"><a class="btn p" href="#experience">See my experience</a><a class="btn s" href="#contact">Get in touch</a></div>
+    <div class="stats">
+      <div><b><span class="n" data-to="25">25</span>+</b><span>years in IT, since 2001</span></div>
+      <div><b><span class="n" data-to="20">20</span></b><span>engineers mentored</span></div>
+      <div><b><span class="n" data-to="6">6</span></b><span>roles across 5 employers</span></div>
+      <div><b><span class="n" data-to="4">4</span></b><span>government sectors served</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about"><div class="w rv">
+  <h2>About</h2>
+  <div class="two">
+    <div>
+      <p>I started as a trainee in computer hardware and networking and moved through support, system administration, sales and team leadership. I have prepared technical and financial bids, set up servers, designed CCTV and network systems, and led engineers at several levels.</p>
+      <p>I grew up in an army family and was an NCC cadet through school and college, earning the A, B and C certificates, all with A grade. It taught me discipline and teamwork, and I still work that way.</p>
+    </div>
+    <div class="panel"><h3>Right now</h3><ul>
+      <li>Cyber Expert at Geeks Microsystems LLC, Gurugram</li>
+      <li>Supporting digital forensics: evidence collection, imaging and logs</li>
+      <li>Based in Ambala Cantt, Haryana</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="w rv">
+  <h2>Experience</h2>
+  <div class="tl">
+    <details name="job" open><summary><span class="when">July 2023 to today</span><b>Cyber Expert</b><i>Geeks Microsystems LLC, Gurugram</i></summary>
+      <p>Assist forensic experts in collecting, preserving and analysing digital evidence from computers, mobile devices and storage media. I keep evidence logs and case files, image and back up media under supervision, and follow chain-of-custody rules.</p></details>
+    <details name="job"><summary><span class="when">Aug 2018 to June 2023</span><b>Team Leader</b><i>Geeks Microsystems LLC, Gurugram</i></summary>
+      <p>Led sales and support for website, application and software projects for overseas clients. Covered project scope, hosting and domain guidance, patching, backups, endpoint security and advanced support escalations.</p></details>
+    <details name="job"><summary><span class="when">Sept 2013 to July 2018</span><b>Senior Subject Matter Expert</b><i>Xportsoft Technologies Pvt. Ltd, Ambala</i></summary>
+      <p>Sold and supported IT systems for the Indian Army, Air Force, Railways and BSNL. Prepared technical and financial bids, installed and managed servers, and led technicians for after-sales service.</p></details>
+    <details name="job"><summary><span class="when">Aug 2006 to Aug 2013</span><b>Senior System Administrator, Sales and Support</b><i>Alma InfoTech LLC, Chandigarh</i></summary>
+      <p>Supported defence units, banks, colleges and private firms. Handled quotations, tenders, network and CCTV design, and router setup (Cisco, TP-Link, D-Link). Managed a team of up to 20 engineers.</p></details>
+    <details name="job"><summary><span class="when">May 2003 to July 2006</span><b>Technical Support Engineer and Sales</b><i>Alma Pvt Ltd</i></summary>
+      <p>Sold and supported HCL, TVS, Dell and HP hardware. Served Army units, Air Force wings, State Bank of India, Indian Overseas Bank and engineering colleges.</p></details>
+    <details name="job"><summary><span class="when">July 2001 to April 2003</span><b>Trainee, then IT Assistant</b><i>Royal Institute of Electronic Engg, Chandigarh</i></summary>
+      <p>Began in hardware and networking, then handled customer queries, call logging, complaints and hardware troubleshooting.</p></details>
+  </div>
+</div></section>
+
+<section id="skills"><div class="w rv">
+  <h2>Skills</h2>
+  <div class="tabs" role="group" aria-label="Filter skills">
+    <button class="tab" aria-pressed="true" data-f="all">All</button>
+    <button class="tab" aria-pressed="false" data-f="net">Networking</button>
+    <button class="tab" aria-pressed="false" data-f="srv">Servers and systems</button>
+    <button class="tab" aria-pressed="false" data-f="sec">Security and forensics</button>
+    <button class="tab" aria-pressed="false" data-f="sal">Sales and tenders</button>
+    <button class="tab" aria-pressed="false" data-f="lead">Leadership</button>
+  </div>
+  <ul class="chips" id="chips">
+    <li data-c="net">LAN and WAN</li><li data-c="net">VPN</li><li data-c="net">VoIP</li><li data-c="net">DNS and DHCP</li><li data-c="net">Cisco, Netgear, TP-Link, D-Link</li><li data-c="net">Wi-Fi</li><li data-c="net">CCTV systems</li>
+    <li data-c="srv">Windows Server 2003 to 2019</li><li data-c="srv">Active Directory</li><li data-c="srv">VMware</li><li data-c="srv">Microsoft 365 and Exchange</li><li data-c="srv">Windows and macOS</li><li data-c="srv">Linux: Kali, Ubuntu, Red Hat</li><li data-c="srv">BOSS OS</li>
+    <li data-c="sec">Evidence imaging</li><li data-c="sec">Chain of custody</li><li data-c="sec">Endpoint security</li><li data-c="sec">Patch management</li><li data-c="sec">Audit and event logs</li>
+    <li data-c="sal">Technical bidding</li><li data-c="sal">Financial bidding</li><li data-c="sal">Government tenders</li><li data-c="sal">Pricing negotiation</li><li data-c="sal">Technical documentation</li>
+    <li data-c="lead">Team management</li><li data-c="lead">Customer service</li><li data-c="lead">Project scoping</li><li data-c="lead">Product management</li><li data-c="lead">Market analysis</li>
+  </ul>
+  <div class="clients">
+    <h3>Organisations I have supported</h3>
+    <ul class="chips"><li>Indian Army</li><li>Indian Air Force</li><li>Indian Railways</li><li>BSNL</li><li>State Bank of India</li><li>Indian Overseas Bank</li><li>Engineering colleges</li><li>Private companies</li></ul>
+  </div>
+</div></section>
+
+<section id="education"><div class="w rv">
+  <h2>Education</h2>
+  <div class="ed">
+    <div><b>2024</b><span>Product Management Program, Grow Junction, grade A+</span></div>
+    <div><b>2011</b><span>Post Graduate Diploma in Computer Application (PGDCA), 82.10%</span></div>
+    <div><b>2003 to 2005</b><span>Diploma in Computer Hardware and Networking (A+, N+, MCSA, MCSE), Chandigarh</span></div>
+    <div><b>2000 to 2003</b><span>BCA, Makhanlal Chaturvedi National University of Journalism and Communication, Bhopal</span></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="w rv">
+  <h2>Contact</h2>
+  <div class="two">
+    <form id="f">
+      <label>Your name<input name="n" required autocomplete="name"></label>
+      <label>Your email<input name="e" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="m" required></textarea></label>
+      <button class="btn p" type="submit">Send by email</button>
+    </form>
+    <div class="links">
+      <p>For IT support, networking work or a conversation about digital forensics, write or call.</p>
+      <a class="btn s" href="mailto:sansraw@gmail.com">sansraw@gmail.com</a>
+      <a class="btn s" href="tel:+919812392062">Call 98123 92062</a>
+      <a class="btn s" href="https://wa.me/919812392062">WhatsApp</a>
+      <span style="color:var(--muted)">Ambala Cantt, Haryana, India</span>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w">© 2026 Lalit Mohan Singh Shakya</div></footer>
+<button class="ib" id="top-btn" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+var d=document,r=d.documentElement,red=matchMedia("(prefers-reduced-motion: reduce)").matches;
+r.classList.add("js");
+var $=function(i){return d.getElementById(i)};
+/* theme */
+try{var s=localStorage.getItem("theme");if(s)r.setAttribute("data-theme",s)}catch(e){}
+$("theme").onclick=function(){
+  var c=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+  var n=c==="dark"?"light":"dark";r.setAttribute("data-theme",n);
+  try{localStorage.setItem("theme",n)}catch(e){}
+};
+/* menu */
+var nav=$("nav"),bg=$("burger");
+bg.onclick=function(){var o=nav.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+nav.onclick=function(e){if(e.target.tagName==="A"){nav.classList.remove("open");bg.setAttribute("aria-expanded","false")}};
+/* scroll progress and back to top */
+var bar=$("bar"),tb=$("top-btn"),tick=false;
+function sc(){
+  var h=r.scrollHeight-innerHeight,p=h>0?scrollY/h:0;
+  bar.style.transform="scaleX("+p+")";tb.classList.toggle("on",scrollY>700);tick=false;
+}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(sc)}},{passive:true});sc();
+tb.onclick=function(){scrollTo({top:0,behavior:red?"auto":"smooth"})};
+/* typing */
+var W=["Networking Expert","Technical Support Lead","Digital Forensics Assistant","Tender and Bid Specialist"],wi=0,ci=W[0].length,del=true,el=$("typed");
+if(!red){(function t(){
+  var w=W[wi];
+  if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%W.length}}else{ci++;if(ci>=W[wi].length)del=true}
+  el.textContent=W[wi].slice(0,ci);
+  var wait=(!del&&ci>=W[wi].length)||(del&&ci===W[wi].length)?1600:(del?40:75);
+  setTimeout(t,wait);
+})()}
+/* counters and reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add("in");
+  e.target.querySelectorAll&&e.target.querySelectorAll(".n").forEach(count);
+})},{threshold:.15});
+function count(n){
+  var to=+n.dataset.to;if(red){n.textContent=to;return}
+  var t0=performance.now();(function f(t){var p=Math.min((t-t0)/1200,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0);
+}
+d.querySelectorAll(".rv").forEach(function(x){io.observe(x)});
+d.querySelectorAll(".n").forEach(function(n){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();count(n)}});o.observe(n)});
+/* skills filter */
+var tabs=d.querySelectorAll(".tab"),chips=d.querySelectorAll("#chips li");
+tabs.forEach(function(b){b.onclick=function(){
+  tabs.forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+  chips.forEach(function(c){c.hidden=b.dataset.f!=="all"&&c.dataset.c!==b.dataset.f});
+}});
+/* contact form */
+$("f").onsubmit=function(e){
+  e.preventDefault();var f=e.target;
+  var body="From: "+f.n.value+" ("+f.e.value+")\n\n"+f.m.value;
+  location.href="mailto:sansraw@gmail.com?subject="+encodeURIComponent("Message from "+f.n.value)+"&body="+encodeURIComponent(body);
+};
+/* network canvas */
+var cv=$("net"),cx=cv.getContext("2d"),Wd,Ht,P=[],m={x:-999,y:-999},dpr=Math.min(devicePixelRatio||1,2),vis=true;
+function size(){
+  var b=cv.parentNode.getBoundingClientRect();Wd=b.width;Ht=b.height;
+  cv.width=Wd*dpr;cv.height=Ht*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+  var n=Math.max(28,Math.min(Math.round(Wd*Ht/15000),90));P=[];
+  for(var i=0;i<n;i++)P.push({x:Math.random()*Wd,y:Math.random()*Ht,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4});
+}
+function draw(){
+  var cs=getComputedStyle(r),a=cs.getPropertyValue("--accent").trim(),b=cs.getPropertyValue("--accent2").trim();
+  cx.clearRect(0,0,Wd,Ht);
+  for(var i=0;i<P.length;i++){
+    var p=P[i];
+    if(!red){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>Wd)p.vx*=-1;if(p.y<0||p.y>Ht)p.vy*=-1}
+    for(var j=i+1;j<P.length;j++){
+      var q=P[j],dx=p.x-q.x,dy=p.y-q.y,dd=Math.sqrt(dx*dx+dy*dy);
+      if(dd<130){cx.globalAlpha=(1-dd/130)*.45;cx.strokeStyle=a;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
+    }
+    var mx=p.x-m.x,my=p.y-m.y,md=Math.sqrt(mx*mx+my*my);
+    if(md<170){cx.globalAlpha=(1-md/170)*.9;cx.strokeStyle=b;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(m.x,m.y);cx.stroke()}
+    cx.globalAlpha=.85;cx.fillStyle=md<170?b:a;cx.beginPath();cx.arc(p.x,p.y,md<170?3:2.2,0,6.283);cx.fill();
+  }
+  cx.globalAlpha=1;
+}
+function loop(){if(vis)draw();requestAnimationFrame(loop)}
+size();draw();
+if(!red)requestAnimationFrame(loop);
+addEventListener("resize",function(){size();draw()});
+var hero=cv.parentNode;
+hero.addEventListener("pointermove",function(e){var b=hero.getBoundingClientRect();m.x=e.clientX-b.left;m.y=e.clientY-b.top;if(red)draw()});
+hero.addEventListener("pointerleave",function(){m.x=m.y=-999;if(red)draw()});
+new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(hero);
+})();
+</script>
+</body>
+</html>
